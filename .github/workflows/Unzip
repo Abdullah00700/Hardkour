@@ -4,7 +4,7 @@ on:
     inputs:
       zip:
         description: Zip filename in repo root
-        default: GeminiOmniStudio-v4.zip
+        default: hardkour-project-V4.zip
 permissions:
   contents: write
 jobs:
